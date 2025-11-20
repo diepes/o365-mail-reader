@@ -1,0 +1,18 @@
+[project]
+name = "o365reader"
+version = "0.1.1"
+description = "Python read O365 mailboxes using Microsoft Graph API"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+    "requests",
+    "python-dotenv",
+    "requests",
+    "webbrowser",
+    "urllib.parse",
+    "http.server",
+    "socketserver",
+    "threading",
+    "json",
+    "os",
+]
